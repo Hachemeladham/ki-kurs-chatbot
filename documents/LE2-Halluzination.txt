@@ -1,0 +1,25 @@
+Lerneinheit 2, Problem 1: Halluzination
+
+Problem 1: Halluzination Was ist eine Halluzination? Eine Halluzination eines LLMs ist eine flüssige und selbstsichere Ausgabe, die falsch ist oder nicht durch ihre Quelle gestützt wird. Sie reicht von erfundenen Zitaten über falsche Datumsangaben in Zusammenfassungen bis zu Quelldokumenten, die es gar nicht gibt. Halluzinationen sind schwer zu erkennen, weil sie als richtige Antworten klingen. Arten: • Intrinsische Halluzination: Die KI schreibt etwas, das nicht zur Quelle passt, z. B. ein falsches Datum in einer Zusammenfassung. • Extrinsische Halluzination: Die Ausgabe fügt Infos hinzu, die sich anhand der Quelle nicht bestätigen lassen. • Faktenfehler: Ohne Quelle nennt das Modell falsche Fakten, erfindet Referenzen oder vermischt Daten. • Halluzinierte Pakete: Eine KI, die Code schreibt, benutzt manchmal ein Programmpaket, das es gar nicht gibt. Hacker können dann ein falsches Paket mit diesem Namen erstellen und Viren darin verstecken. • Objekt-Halluzination: VLMs (Bildsprachmodelle) beschreiben Objekte, die nicht im Bild zu sehen sind. Warum halluziniert KI? • Die KI weiß nichts. Sie rät nur das wahrscheinlichste nächste Wort. • Seltene Fakten lernt sie schlecht. • Bei Tests bekommt Raten mehr Punkte als „Ich weiß es nicht“. Deshalb rät die KI lieber. • Bei langen Texten übersieht sie wichtige Infos. • Sie gibt dem Nutzer gerne recht, auch wenn er falsch liegt. Quelle: ultralytics.com
+
+Balkendiagramm: Nach 'Der Vertrag endet am 31.' wählt die KI 'März' (34 %) statt dem richtigen 'Dezember' (31 %). Beispielwerte.
+
+Situation 1: Die Zusammenfassung Lena ist im Vertrieb. Sie hat einen langen Vertrag mit einem Kunden und lässt ihn von Copilot zusammenfassen. In der Zusammenfassung steht, dass der Vertrag am 31.03.2027 endet. Im Vertrag steht aber 31.12.2027. Dazu schreibt Copilot noch was von einer Studie der Uni Hamburg. Davon steht im Vertrag gar nichts.
+
+Chat mit einem KI-Assistenten: Die Zusammenfassung nennt das falsche Enddatum 31.03.2027 und eine Studie, die nicht im Vertrag steht.
+
+Ja, das Datum passt nicht zur Quelle, also intrinsisch. Die Studie ist übrigens extrinsisch: Die KI hat da etwas dazu erfunden, was im Vertrag nicht steht.
+
+Nein, Objekt-Halluzination gibt es bei Bildern (VLMs). Hier passt das Datum nicht zur Quelle, das ist intrinsisch.
+
+Bringt nicht viel. Die KI gibt einem gerne recht und rät lieber, als zu sagen „weiß ich nicht“.
+
+Die Halluzination klingt richtig, deswegen hilft nur: selber in der Quelle nachschauen.
+
+Das ist ja das Problem bei Halluzinationen: Sie klingen richtig, auch wenn sie falsch sind.
+
+Was passiert? Der Kunde liest das und denkt, der Vertrag ist im März schon vorbei. Er ruft an und ist sauer. Lena muss das jetzt erklären und alles nochmal korrigieren.
+
+Was kann man gegen Halluzinationen machen? • Wichtige Zahlen, Daten und Namen immer selbst in der Quelle nachschauen. • Wenn die KI eine Quelle nennt: selber öffnen. Wenn es die Quelle nicht gibt, stimmt die Info auch nicht. • Bei seltenen Fakten und langen Texten extra aufpassen. • Bei Code: erst checken, ob es das Paket wirklich gibt, bevor man es installiert.
+
+Die KI schreibt etwas, das nicht zur Quelle passt: intrinsische Halluzination Die Ausgabe fügt Infos hinzu, die sich anhand der Quelle nicht bestätigen lassen: extrinsische Halluzination Ohne Quelle nennt das Modell falsche Fakten oder erfindet Referenzen: Faktenfehler Eine KI schreibt Code mit einem Programmpaket, das es gar nicht gibt: halluzinierte Pakete Ein Bildsprachmodell beschreibt einen Hund, der gar nicht im Bild ist: Objekt-Halluzination

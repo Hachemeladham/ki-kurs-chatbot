@@ -1,0 +1,19 @@
+Lerneinheit 2, Problem 2: Datenschutz
+
+Problem 2: Datenschutz Alles, was du in eine KI eintippst, geht an den Anbieter. Bei einem privaten Account kann er deine Eingaben speichern und oft auch zum Training nutzen. Die Server stehen meistens außerhalb der EU. Bei Kundendaten ist das ein echtes Problem. Warum, siehst du in zwei kurzen Videos über Max aus dem Kundenservice: Video 1: Wohin geht die Kunden-Mail? Video 2: So machst du es richtig. Quelle: ensecur.de/large-language-model-risiko/
+
+Beim privaten Account weiß keiner, was mit den Daten passiert, vielleicht gehen sie sogar ins Ausland. Kundendaten haben da nichts zu suchen.
+
+Bei den Firmen-Tools weiß man, wo die Daten hingehen. IT und Datenschutz haben die vorher geprüft.
+
+Auch hier gilt Datensparsamkeit, also nur das, was wirklich nötig ist. Für eine Zusammenfassung braucht die KI den Namen nicht.
+
+Ja, so sind die Daten anonymisiert. Die Zusammenfassung wird trotzdem gut, und der Kunde ist geschützt.
+
+Eine Kunden-Mail mit Name und Adresse zusammenfassen: Firmen-Tool Den Text für einen neuen Hoodie im Shop schreiben: Firmen-Tool Eine Liste mit Preisen von unseren Lieferanten auswerten: Firmen-Tool Zu Hause ein Rezept fürs Abendessen suchen: privat okay Eine Geburtstagskarte für deine Oma schreiben: privat okay
+
+Hallo, ich bin Jonas Becker. Mein Hoodie in Größe L ist nach zwei Wochen immer noch nicht da. Meine Adresse ist Lindenstraße 12 in Leipzig. Bestellt habe ich am 1. Dezember. Im Anhang ist ein Foto von mir mit meinem alten Hoodie. Ihr erreicht mich unter 01765550123. Viele Grüße
+
+Übung 3: Mach die Mail anonym. Zieh die passenden Platzhalter in die Lücken. Achtung: Nicht jedes Wort passt.
+
+Hallo, ich bin [Kunde A]. Mein Hoodie in Größe L ist nach zwei Wochen immer noch nicht da. Meine Adresse ist [Adresse]. Bestellt habe ich am 1. Dezember. Im Anhang ist [Foto entfernt]. Ihr erreicht mich unter [Telefonnummer].

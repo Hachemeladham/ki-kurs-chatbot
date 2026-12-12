@@ -1,0 +1,16 @@
+Lerneinheit 3: LLM-Agenten
+
+Was ist das? Ein Agent bekommt ein Ziel, nicht eine feste Anleitung. Das LLM plant selbst die nächsten Schritte, nutzt Werkzeuge (z. B. Kalender, Suche, E-Mail), schaut sich das Ergebnis an und plant weiter. Das ist eine Schleife: denken → handeln → prüfen. Yao et al. (2022) nennen dieses Prinzip „ReAct“ (Reasoning + Acting). In n8n gibt es dafür einen eigenen „AI Agent“-Node.
+Aus der Forschung: Wang et al. (2023) beschreiben, woraus ein Agent besteht: ein LLM als „Gehirn“, ein Gedächtnis, eine Planung und Werkzeuge zum Handeln.
+Beispiel in der Firma: Ein Mitarbeiter schreibt: „Plane meine Dienstreise nach Berlin am Dienstag.“ Der Agent prüft den Kalender, sucht Zugverbindungen und Hotels und macht einen Vorschlag. Vor dem Buchen bestätigt ein Mensch.
+
+Grafik 3: Ein Agent arbeitet in einer Schleife und nutzt Werkzeuge.
+Vorteile:
+Flexibel: Kann offene Aufgaben lösen, bei denen der Weg vorher nicht klar ist.
+Kann viele Werkzeuge verbinden.
+Risiken:
+Weniger vorhersehbar, teurer und langsamer; Fehler können sich summieren (Anthropic 2024).
+„Excessive Agency“ (zu viel Handlungsfreiheit): Der Agent hat zu viele Rechte und tut etwas Schädliches (OWASP 2025).
+Prompt Injection (versteckter Befehl): Ein fremder Text (z. B. in einer E-Mail) gibt dem Agenten heimlich Befehle (OWASP 2025).
+Gegenmaßnahmen: wenige Rechte geben, wichtige Aktionen von einem Menschen bestätigen lassen.
+Quellen: Yao et al. (2022) · Wang et al. (2023) · Anthropic (2024) · OWASP (2025) · n8n Docs: AI Agent node – https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/

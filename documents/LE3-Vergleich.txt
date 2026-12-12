@@ -1,0 +1,22 @@
+Lerneinheit 3: Workflow, RAG und Agent im Vergleich
+
+Vergleich der drei Wege:
+- Wer bestimmt die Schritte? Workflow: der Mensch (vorher). RAG: der Mensch (immer: suchen, dann antworten). Agent: das LLM selbst.
+- Woher kommt das Wissen? Workflow: Daten im Ablauf. RAG: eigene Dokumente. Agent: Werkzeuge und Suche.
+- Typische Aufgabe: Workflow: wiederkehrende, gleiche Abläufe. RAG: Fragen zu Firmenwissen. Agent: offene Aufgaben mit vielen Schritten.
+- Wie planbar? Workflow: sehr planbar. RAG: planbar. Agent: wenig planbar.
+- Haupt-Risiko: Workflow: starr, der LLM-Schritt kann irren. RAG: falsche oder alte Dokumente. Agent: zu viele Rechte, Fehler summieren sich.
+
+Grafik 4: Vergleich der drei Wege.
+Wichtig: Die drei Wege kann man auch kombinieren. Zum Beispiel kann ein n8n-Workflow einen RAG-Schritt enthalten, oder ein Agent nutzt RAG als Werkzeug. Anthropic (2024) empfiehlt: immer mit der einfachsten Lösung starten und nur dann mehr Freiheit geben, wenn es wirklich nötig ist.
+
+Grafik 5: Entscheidungshilfe – welche Lösung passt?
+Quellen: Anthropic (2024) · BSI (2024)
+
+Beispiele, welche Lösung passt:
+- Jeden Montag werden neue Rechnungen aus dem Postfach gelesen und in eine Tabelle eingetragen: Workflow.
+- Jede neue Anfrage im Kontaktformular wird kurz zusammengefasst und an den Vertrieb geschickt: Workflow.
+- Mitarbeitende fragen einen Chatbot nach den IT-Sicherheitsregeln der Firma: RAG.
+- Der Kundenservice sucht schnell Antworten in 300 Seiten Produkthandbuch: RAG.
+- "Finde einen Termin mit drei Kollegen, buche einen Raum und schick die Einladung": Agent.
+- "Recherchiere drei Anbieter für Laptops, vergleiche Preise und schreib eine kurze Empfehlung": Agent.

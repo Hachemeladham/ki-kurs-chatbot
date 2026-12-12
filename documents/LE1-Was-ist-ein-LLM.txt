@@ -1,0 +1,11 @@
+Lerneinheit 1: Wie funktionieren große Sprachmodelle (LLMs)?
+
+Das lernst du hier: Du kannst erklären, was ein großes Sprachmodell (LLM) ist. Du kannst beschreiben, wie ein LLM eine Antwort erzeugt. Du kennst typische Grenzen von LLMs.
+
+Was ist ein großes Sprachmodell (LLM)? Ein LLM (Large Language Model) ist ein Computerprogramm, das mit riesigen Mengen an Texten trainiert wurde. Dadurch kann es Sprache verarbeiten und selbst Texte schreiben, zum Beispiel E-Mails, Zusammenfassungen oder Antworten auf Fragen. Beispiele, die du bei uns nutzt: Microsoft 365 Copilot, ChatGPT Enterprise, Langdock.
+
+Wie entsteht eine Antwort? Ein LLM „denkt“ nicht wie ein Mensch. Es sagt Wort für Wort voraus, welches Wort am wahrscheinlichsten als Nächstes kommt. Beispiel: „Der Himmel ist …“ blau → 80 % grau → 15 % grün → 1 % Das LLM wählt meistens das wahrscheinlichste Wort und wiederholt das so lange, bis die Antwort fertig ist.
+
+Wie lernt ein LLM? Training: Das LLM liest Milliarden von Texten aus dem Internet, aus Büchern und Artikeln. Dabei lernt es Muster: welche Wörter oft zusammen vorkommen. Transformer: So heißt die Technik dahinter. Sie hilft dem LLM, den Zusammenhang zwischen allen Wörtern in einem Satz zu erkennen. Wichtig: Ein LLM ist keine Datenbank und kein Lexikon. Es speichert kein geprüftes Wissen, sondern nur Sprachmuster. Und sein Wissen endet mit dem Trainingsdatum.
+
+Was heißt das für dich? Klingt gut ≠ ist richtig: Ein LLM kann Fakten erfinden, die sehr überzeugend klingen. Das nennt man Halluzination. Immer prüfen: Kontrolliere Zahlen, Namen und Quellen, bevor du eine KI-Antwort weitergibst. Du bist verantwortlich: Die KI hilft dir, aber die Entscheidung und das Ergebnis bleiben bei dir. Keine vertraulichen Daten: Nutze nur die offiziellen Tools des Unternehmens (mehr dazu in Lerneinheit 4).

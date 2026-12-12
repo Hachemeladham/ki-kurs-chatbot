@@ -1,0 +1,3 @@
+Lerneinheit 2: Das Wichtigste zu Halluzination, Datenschutz und Urheberrecht
+
+Zum Schluss: das Wichtigste Halluzination: Was die KI sagt, klingt richtig, muss es aber nicht sein. Also immer selbst in der Quelle nachschauen. Datenschutz: Nur die Firmen-Tools benutzen und nur die Daten reinkopieren, die wirklich nötig sind. Am besten anonymisiert. Urheberrecht: Keine fremden Werke aufs Shirt, auch nicht übersetzt. Die KI ist ein Werkzeug: eigene Idee rein und das Ergebnis selbst bearbeiten. In LE3 geht es dann darum, wie Automatisierung, RAG und KI-Agenten bei diesen Problemen helfen können.

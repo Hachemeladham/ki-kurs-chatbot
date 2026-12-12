@@ -1,0 +1,13 @@
+Lerneinheit 3: Einsatzmöglichkeiten von LLMs – Überblick
+
+In LE1 haben wir gelernt, wie ein LLM funktioniert. In LE2 ging es um Probleme (Halluzinationen, Datenschutz). In LE3 geht es um die Frage: Wie kann eine Firma LLMs sinnvoll einsetzen? Es gibt drei typische Wege:
+Automatisierungs-Workflow (z. B. mit n8n): feste Schritte, ein LLM ist ein Schritt davon.
+RAG: Das LLM sucht zuerst in eigenen Firmendokumenten und antwortet dann.
+LLM-Agent: Das LLM plant selbst und nutzt Werkzeuge, bis eine Aufgabe erledigt ist.
+Lernziel: Die Lernenden können diese drei Wege unterscheiden und einem Anwendungsfall zuordnen (Bloom: 2 Verstehen / 3 Anwenden).
+Kernidee: Wichtige Unterscheidung (nach Anthropic 2024): Bei einem Workflow folgen LLM und Werkzeuge einem vorher festgelegten Weg. Bei einem Agenten steuert das LLM selbst, welche Schritte und Werkzeuge es nutzt.
+Einfach gesagt: Workflow = Fließband oder Kaffeemaschine: immer dieselben Schritte. RAG = Prüfung mit offenem Buch: erst nachschlagen, dann antworten. Agent = neue Praktikantin mit Auftrag: plant selbst, fragt vor wichtigen Schritten den Chef.
+Quellen: Anthropic (2024)
+LE2: Halluzinationen und Datenschutz gelten auch hier. RAG kann Halluzinationen verringern, aber nicht ganz verhindern.
+LE4: Dort werden die Tools (Langdock, n8n) praktisch genutzt. LE3 liefert das Grundwissen dafür.
+Quellen: BSI (2024)

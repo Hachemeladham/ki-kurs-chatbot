@@ -21,8 +21,8 @@ def process_results(results) -> List[Result]:
         processed_results.append(
             Result(
                 text=text,
-                source=meta["source"],
-                page=meta["page"],
+                source=meta.get("source", meta.get("title")),
+                page=meta.get("page"),
                 distance=dist,
             )
         )

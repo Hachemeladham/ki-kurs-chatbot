@@ -1,0 +1,9 @@
+Lerneinheit 3: Wörterliste (schwierige Wörter einfach erklärt)
+
+Auslöser / Trigger: das Ereignis, das einen Workflow startet (z. B. neue E-Mail).
+Node: ein Baustein (ein Schritt) in n8n.
+Wissensbasis: Sammlung von Firmendokumenten, in der RAG sucht.
+Werkzeug (Tool): ein Programm, das der Agent benutzen darf (Kalender, Suche, E-Mail).
+Halluzination: Das LLM erfindet etwas Falsches, klingt aber sicher (siehe LE2).
+Prompt Injection: ein versteckter Befehl in einem fremden Text, der den Agenten austrickst.
+Excessive Agency: Der Agent darf zu viel und kann dadurch Schaden machen.

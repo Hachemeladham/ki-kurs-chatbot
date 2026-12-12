@@ -1,0 +1,15 @@
+Lerneinheit 3: Automatisierungs-Workflow (n8n)
+
+Was ist das? Ein Workflow ist eine Kette aus festen Schritten. Ein Auslöser (englisch „Trigger“) startet den Ablauf, z. B. eine neue E-Mail. Danach kommen Aktionen nacheinander. In n8n heißt jeder Schritt „Node“ (Baustein). Ein LLM kann ein Schritt in der Kette sein, z. B. „Text zusammenfassen“. Aber der Weg selbst ist immer gleich – ein Mensch hat ihn vorher gebaut.
+Beispiel in der Firma: Eine neue Bewerbung kommt per E-Mail. Das startet den Workflow. Das LLM fasst den Lebenslauf in 3 Sätzen zusammen. Dann wird die Bewerbung automatisch in eine Excel-Liste eingetragen, und die Personalabteilung bekommt eine Nachricht. Achtung: Bewerbungen enthalten personenbezogene Daten. Darum nur mit den offiziellen Firmen-Tools, nie mit privaten Accounts (DSGVO, siehe LE2).
+
+Grafik 1: Ein Workflow hat feste Schritte. Nur ein Schritt nutzt das LLM.
+Vorteile:
+Vorhersehbar: Jeder Durchlauf ist gleich.
+Gut prüfbar und günstig.
+Spart Zeit bei Aufgaben, die oft gleich ablaufen.
+Risiken:
+Starr: Passt eine Anfrage nicht ins Schema, hilft der Workflow nicht.
+Der LLM-Schritt kann sich trotzdem irren (siehe LE2: Halluzinationen).
+Daten gehen an einen externen KI-Dienst → Datenschutz prüfen (siehe LE2).
+Quellen: n8n Docs: Node types – https://docs.n8n.io/integrations/builtin/node-types/ · Anthropic (2024)

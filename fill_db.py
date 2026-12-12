@@ -18,7 +18,7 @@ emb = embedding_functions.SentenceTransformerEmbeddingFunction(
 
 # Kollektion erstellen
 collection = client.get_or_create_collection(
-    name="studienberatung",
+    name="ki_kurs",
     embedding_function=emb,
     configuration={
         "hnsw": {
@@ -55,7 +55,7 @@ collection.add(
 
 # Datenbank abfragen
 results = collection.query(
-    query_texts=["Ist es sinnvoll, zu studieren?"],
+    query_texts=["Was ist eine Halluzination?"],
     n_results=2,
 )
 

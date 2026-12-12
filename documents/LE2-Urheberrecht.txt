@@ -1,0 +1,21 @@
+Lerneinheit 2, Problem 3: Urheberrecht
+
+Problem 3: Urheberrecht KI-Tools haben beim Training riesige Mengen an Texten, Bildern und Songs gesehen. Manchmal geben sie Teile davon fast wörtlich wieder, ohne dass du es merkst. Für uns als Modelabel ist das wichtig: Alles, was auf ein Shirt kommt, muss uns wirklich gehören. Wie das schiefgehen kann, siehst du in zwei kurzen Videos über Sara aus dem Design-Team: Video 1: Wem gehört das Shirt? Video 2: So machst du es richtig. Quelle: kpmg-law.de (François Heynike, Leiter Technologierecht)
+
+Wenn die KI einen geschützten Text nur übersetzt, ist er immer noch geschützt. Der Song ist noch nicht gemeinfrei.
+
+Eine eigene Zeile ist kein fremder Songtext. Und weil Sara sie selbst überarbeitet, wird sie wirklich unsere.
+
+Dass KI benutzt wurde, kann man dazuschreiben, aber die fremde Zeile darf man deswegen trotzdem nicht nehmen.
+
+Auch das neue Motiv wäre nur von der KI. Es wäre wieder nicht geschützt, und die Konkurrenz dürfte es kopieren.
+
+So steckt Saras eigene Arbeit im Motiv. Dann ist es geschützt und gehört wirklich uns.
+
+Dann verkauft der andere Shop weiter unser Motiv, und wir können nichts dagegen machen.
+
+Das ist eine Zeile aus einem fremden Rap-Song, nur übersetzt. Sie gehört weiter dem Rapper. Ohne seine Erlaubnis darf sie nicht aufs Shirt.
+
+Das Motiv hat nur die KI gemacht. Darum ist es nicht geschützt, und jeder darf es kopieren. Besser: Die KI-Idee als Skizze nehmen und selbst weiterzeichnen.
+
+Der neue Song einer bekannten Rapperin: geschützt Ein Gedicht von Goethe (gestorben 1832): nicht geschützt Ein Bild, das nur die KI aus einem kurzen Prompt gemacht hat: nicht geschützt Ein Foto, das ein Fotograf letztes Jahr gemacht hat: geschützt Ein Motiv, das Sara selbst gezeichnet hat: geschützt

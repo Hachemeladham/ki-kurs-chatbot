@@ -1,0 +1,10 @@
+Quellenverzeichnis des Kurses
+
+Anthropic (2024). Building effective agents. https://www.anthropic.com/engineering/building-effective-agents
+BSI – Bundesamt für Sicherheit in der Informationstechnik (2024). Generative KI-Modelle: Chancen und Risiken für Industrie und Behörden. Englische Fassung: https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/KI/Generative_AI_Models.pdf
+Gao, Y. et al. (2023). Retrieval-Augmented Generation for Large Language Models: A Survey. arXiv:2312.10997. https://arxiv.org/abs/2312.10997
+Lewis, P. et al. (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS 2020. https://arxiv.org/abs/2005.11401
+n8n (o. J.). Dokumentation: Node types; AI Agent node; Retrieve relevant context. https://docs.n8n.io/
+OWASP (2025). Top 10 for LLM Applications: LLM01 Prompt Injection, LLM06 Excessive Agency. https://genai.owasp.org/llmrisk/llm062025-excessive-agency/
+Wang, L. et al. (2023). A Survey on Large Language Model based Autonomous Agents. arXiv:2308.11432. https://arxiv.org/abs/2308.11432
+Yao, S. et al. (2022). ReAct: Synergizing Reasoning and Acting in Language Models. ICLR 2023. https://arxiv.org/abs/2210.03629

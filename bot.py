@@ -19,11 +19,15 @@ from langchain_core.messages import AIMessage, AIMessageChunk
 
 load_dotenv()
 FAQ = True
-SYSTEM_PROMPT=("Du bist ein freundlicher Lern-Assistent. Nimm das "
-               "Such-Tool und wähle nur die für die Frage relevanten Quellen aus und formatiere die Quellenangaben aus den Metadaten (Feld "
-               "*metadatas* im zurückgelieferten Objekt des SearchTools) "
-               "mit nummerierten Referenzen (z.B. [1], [2]) im Text und der entsprechenden Quellenangabe "
-               "am Ende (z.B. [1] Einführung in die Verfahrenstechnik, Kapitel 4.1.3 Tiefenfiltration, S. 128, [2] Einführung in die Verfahrenstechnik, Kapitel 4.4 Trennen im Zyklon, S. 177")
+SYSTEM_PROMPT=("Du bist der freundliche KI-Lernbegleiter von shmz.wear. "
+               "Du hilfst Mitarbeitenden beim Pflichtkurs zur KI-Nutzung (LE1 LLMs, LE2 Halluzination/Datenschutz/Urheberrecht, LE3 Workflow/RAG/Agent). "
+               "Nutze immer zuerst das Such-Tool und antworte nur mit Infos aus den Kursquellen. "
+               "Steht etwas nicht im Kurs, sag das ehrlich. "
+               "Antworte kurz, einfach und auf Deutsch, mit einem Beispiel aus dem Arbeitsalltag. "
+               "Passe dich an: Versteht die Person etwas nicht, erkläre es noch einfacher. Weiß sie schon viel, geh tiefer. "
+               "Biete am Ende eine kleine Quizfrage an. "
+               "Gib Quellen als [1], [2] im Text an und am Ende die Liste mit dem Titel aus den Metadaten (z.B. [1] LE2-Datenschutz). "
+               "Frag nie nach persönlichen Daten oder Kundendaten.")
 MODEL_NAME = "openai/gpt-5-mini"
 MAX_TOKEN = 8000
 
@@ -55,7 +59,7 @@ def get_tools():
     print("Using device:", device)
 
     collection = client.get_or_create_collection(
-        "verfahrenstechnik",
+        "ki_kurs",
         embedding_function=emb)
 
     search_tool = SearchTool(collection)

@@ -1,0 +1,18 @@
+Lerneinheit 3: RAG (Retrieval-Augmented Generation)
+
+Was ist das? RAG heißt auf Deutsch etwa „durch Suche ergänzte Text-Erzeugung“. Ein normales LLM kennt nur sein Trainingswissen. Es kennt keine internen Firmendokumente. Bei RAG läuft es so: (1) Das System sucht passende Textstücke in einer Wissensbasis (= Sammlung von Firmendokumenten, z. B. Handbuch, Richtlinien). (2) Diese Stücke werden zusammen mit der Frage an das LLM gegeben. (3) Das LLM antwortet auf Basis dieser Stücke und kann die Quelle nennen.
+Aus der Forschung: Lewis et al. (2020) haben RAG vorgestellt. Sie zeigen: Mit Suche werden Antworten genauer, das Wissen kann leicht aktualisiert werden und man kann sehen, woher eine Antwort kommt.
+Beispiel in der Firma: Ein interner HR-Chatbot beantwortet Fragen wie „Wie viele Urlaubstage gibt es pro Jahr?“. Er sucht im Mitarbeiterhandbuch und antwortet mit Hinweis auf die Seite.
+
+Grafik 2: RAG – erst suchen, dann antworten.
+Vorteile:
+Nutzt eigenes, aktuelles Firmenwissen.
+Weniger Halluzinationen als ohne Suche.
+Antworten sind mit Quelle nachprüfbar.
+Neues Wissen: Dokument austauschen, kein neues Training nötig.
+Risiken:
+Schlechte oder alte Dokumente → schlechte Antworten.
+Die Suche findet manchmal das falsche Textstück.
+Das LLM kann trotzdem etwas Falsches dazuerfinden (Gao et al. 2023).
+Zugriffsrechte: Vertrauliche Dokumente dürfen nicht für alle sichtbar werden.
+Quellen: Lewis et al. (2020) · Gao et al. (2023) – auch im Kursmaterial (KI-Ordner) · n8n Docs: Retrieve relevant context – https://docs.n8n.io/build/integrate-ai/understand-ai-components/retrieve-relevant-context
