@@ -40,17 +40,11 @@ emb = embedding_functions.SentenceTransformerEmbeddingFunction(
     device="cpu",
     trust_remote_code=True,
 )
-collection = client.get_or_create_collection(
-     "verfahrenstechnik",
-     embedding_function=emb,
-     configuration={
-        "hnsw": {
-            "space": "cosine",
-            "num_threads": 1,
-            "ef_construction": 200,
-            "ef_search": 200,
-        }
-    },
+emb = embedding_functions.OpenAIEmbeddingFunction(
+        api_key=os.getenv("OPENROUTER_API_KEY"),
+        api_base="https://openrouter.ai/api/v1",
+        model_name="openai/text-embedding-3-small"
+)
 )
 #
 ids = []
