@@ -1,0 +1,28 @@
+Lerneinheit 4: Fahrstunde mit Langdock und n8n (Niveau: schwer)
+
+Ziel: Sie können Langdock und n8n für eine Aufgabe nutzen und entscheiden, welche Daten Sie eingeben dürfen.
+
+Welches Tool wofür? Copilot: in Outlook, Word, Teams (z. B. lange Mail kürzen). ChatGPT Enterprise: Texte schreiben, Ideen sammeln (z. B. Text zur neuen Hoodie-Kollektion). Langdock: eigene Assistenten mit unseren Dokumenten (z. B. Fragen zu Versand-Regeln). n8n: Abläufe automatisch machen (z. B. jede neue Bestellung in die Liste eintragen). Alle 4 sind Firmen-Tools mit Vertrag. Private Accounts: nie.
+
+Langdock-Assistent bauen in 5 Schritten:
+1. Name: Geben Sie dem Assistenten einen klaren Namen, z. B. Retouren-Helfer. Dann wissen alle im Team, wofür er da ist.
+2. Anweisung: Wer ist er? Was soll er tun? Wie soll er antworten? Der Satz „Antworte nur mit den Dokumenten“ macht Halluzinationen seltener.
+3. Wissen (Dokumente): Hier laden Sie Dokumente hoch. Der Assistent sucht zuerst darin. Das ist RAG aus LE3. Nur Dokumente, die alle sehen dürfen. Keine Kundenlisten, keine Gehälter.
+4. KI-Modell: Für den Anfang die Voreinstellung lassen.
+5. Testen: Stimmt die Antwort? Steht die Quelle dabei? Erst dann für das Team freigeben.
+Warum Langdock? shmz.wear hat mit Langdock einen Vertrag zum Datenschutz, und die Daten bleiben auf Servern in der EU. Darum ist Langdock erlaubt, privates ChatGPT nicht (siehe LE2).
+
+Guter Prompt in 4 Teilen: Rolle (Du bist ein freundlicher Mitarbeiter im Kundenservice von shmz.wear). Aufgabe (Schreib eine kurze Antwort auf eine Retoure-Anfrage). Kontext (Die Rückgabe ist 14 Tage nach Erhalt kostenlos möglich). Format (Maximal 4 Sätze, per Sie, ohne Fachwörter). Nicht in den Prompt: Passwörter, Kundennummern, persönliche Daten.
+
+n8n-Workflow bauen (wie ein Fließband): + klicken, Auslöser wählen (neue Mail). KI-Baustein: „Fasse zusammen.“ Baustein: Zeile in die Liste. Baustein: Antwort-Mail. Testen. Alle Schritte grün? Dann aktivieren. Jedes Kästchen macht eine Sache.
+
+Situation Max: Max aus dem Kundenservice will eine lange Kunden-Mail im Retouren-Helfer in Langdock zusammenfassen lassen. In der Mail stehen Name, Adresse und Telefonnummer. Richtig: Erst Name, Adresse und Telefonnummer entfernen, dann den Rest einfügen. Auch im Firmen-Tool gilt: nur die Daten, die wirklich nötig sind.
+
+Situation Rückzahlung: Das Team fragt, ob n8n den Kunden das Geld automatisch zurückzahlen kann. Richtig: n8n bereitet die Rückzahlung vor, aber ein Mensch klickt auf „Zahlen“. Bei Geld entscheidet ein Mensch.
+
+Die 5 goldenen Regeln:
+1. Nur Firmen-Tools: Copilot, ChatGPT Enterprise, Langdock, n8n. Privat: nie.
+2. Erst anonymisieren: nur die Daten, die wirklich nötig sind.
+3. Immer prüfen: Zahlen, Namen, Quellen. Klingt gut heißt nicht richtig.
+4. Keine fremden Werke: KI ist ein Werkzeug, kein Künstler.
+5. Mensch entscheidet: bei Geld, Kunden und wichtigen Schritten. Im Zweifel: fragen.

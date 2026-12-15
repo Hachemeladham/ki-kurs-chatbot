@@ -1,0 +1,16 @@
+Lerneinheit 1: Zeitreise, Blick ins KI-Gehirn und Situationen
+
+Zeitreise: Sie nutzen KI schon länger, als Sie denken.
+2010, Handy-Tastatur: Sie tippen „Bin gleich …“ und Ihr Handy schlägt „da“, „zuhause“ oder „fertig“ vor. Es hat gelernt, welche Wörter oft nach Ihren Wörtern kommen. Ein LLM wie Copilot macht im Prinzip das Gleiche: Es rät das nächste Wort. Nur hat es viel mehr Texte gelesen und kann so ganze Mails und Texte schreiben. Gleiche Idee, nur größer.
+2017, Transformer: Forscher von Google stellen den Transformer vor. Fast alle heutigen LLMs bauen darauf auf, auch Copilot und ChatGPT. Der Transformer schaut sich alle Wörter im Satz gleichzeitig an. So erkennt er, dass „bequem“ zu „Hoodie“ gehört. Erst dadurch kann eine KI lange, sinnvolle Texte schreiben.
+2022, ChatGPT: Am 30. November 2022 kommt ChatGPT raus. Jeder kann einfach mit einem LLM chatten. Nach etwa zwei Monaten nutzen es rund 100 Millionen Menschen. Viele Mitarbeitende probieren KI seitdem heimlich mit privaten Accounts aus.
+Heute bei shmz.wear: Es gibt offizielle Tools: Copilot, ChatGPT Enterprise, Langdock und n8n.
+
+Blick ins KI-Gehirn: So entsteht eine Antwort in 5 Schritten.
+1. Training: Vorher hat die KI Milliarden Texte gelesen (Bücher, Webseiten, Artikel). Sie lernt Muster, welche Wörter oft zusammen vorkommen. Kein geprüftes Wissen. Ihr Wissen endet mit dem Trainingsdatum.
+2. Ihre Frage (Prompt): Alles fängt mit Ihrem Text an. Je klarer Sie fragen, desto besser die Antwort.
+3. Tokens und Embeddings: Die KI zerlegt Ihren Text in kleine Stücke, die Tokens. Ein Token ist ein Wort oder ein Teil davon. Dann macht sie aus jedem Token eine Zahlenreihe, ein Embedding. Wörter mit ähnlicher Bedeutung bekommen ähnliche Zahlen, z. B. Hoodie und Pullover.
+4. Das Modell (Transformer mit Attention): Hier rechnet die KI. Der Transformer nutzt Attention (Aufmerksamkeit): Jedes Wort schaut auf alle anderen Wörter und prüft, welche wichtig sind. So merkt er, dass bequem zum Hoodie gehört. Das Modell hat viele solche Schichten hintereinander.
+5. Wahrscheinlichkeit und Antwort: Die KI berechnet für jedes mögliche nächste Wort eine Wahrscheinlichkeit und nimmt meist das wahrscheinlichste. Das macht sie Wort für Wort. Sie weiß nichts, sie rechnet. Darum klingt eine Antwort oft gut, ist aber nicht immer richtig.
+
+Situation Lena (Kundenservice): Lena fragt Copilot nach der Rückgabefrist. Copilot sagt sicher „30 Tage“, bei shmz.wear sind es aber 14 Tage. Grund: Die KI hat das wahrscheinlichste Wort geraten (viele Shops haben 30 Tage), sie kennt unsere Regeln nicht und ist keine Datenbank. Richtig handeln: Fakten wie Fristen, Preise und Namen selbst in unseren Regeln prüfen und die Antwort korrigieren. Nicht so lange fragen, bis die richtige Zahl kommt, und nicht ungeprüft an Kunden schicken. Sie sind verantwortlich.

@@ -40,12 +40,7 @@ emb = embedding_functions.SentenceTransformerEmbeddingFunction(
     device="cpu",
     trust_remote_code=True,
 )
-emb = embedding_functions.OpenAIEmbeddingFunction(
-        api_key=os.getenv("OPENROUTER_API_KEY"),
-        api_base="https://openrouter.ai/api/v1",
-        model_name="openai/text-embedding-3-small"
-)
-)
+
 #
 ids = []
 metadatas = []
