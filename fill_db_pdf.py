@@ -1,3 +1,5 @@
+import os
+
 import chromadb
 from chromadb.utils import embedding_functions
 from langchain_text_splitters import RecursiveCharacterTextSplitter
@@ -35,12 +37,29 @@ text_splitter = RecursiveCharacterTextSplitter(
 #
 # # Vektordatenbank einrichten und Kollektion erstellen
 client = chromadb.PersistentClient(path="./chroma_neu")
-emb = embedding_functions.SentenceTransformerEmbeddingFunction(
-    model_name="jinaai/jina-embeddings-v2-base-de",
-    device="cpu",
-    trust_remote_code=True,
+# emb = embedding_functions.SentenceTransformerEmbeddingFunction(
+#     model_name="jinaai/jina-embeddings-v2-base-de",
+#     device="cpu",
+#     trust_remote_code=True,
+# )
+emb = embedding_functions.OpenAIEmbeddingFunction(
+        api_key=os.getenv("OPENROUTER_API_KEY"),
+        api_base="https://openrouter.ai/api/v1",
+        model_name="openai/text-embedding-3-small"
 )
 
+collection = client.get_or_create_collection(
+     "verfahrenstechnik",
+     embedding_function=emb,
+     configuration={
+        "hnsw": {
+            "space": "cosine",
+            "num_threads": 1,
+            "ef_construction": 200,
+            "ef_search": 200,
+        }
+    },
+)
 #
 ids = []
 metadatas = []
